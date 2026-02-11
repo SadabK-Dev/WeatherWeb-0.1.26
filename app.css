@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta", sans-serif;
+}
+
+.container {
+  max-width: 1600px;
+  height: 100vh;
+  background-image: url(bg.jpg);
+  background-size: auto;
+  background-size: cover;
+}
+
+.weatherForm {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+/* Search box*/
+.usr-inputBox {
+  margin-top: 13rem;
+  padding: 0 1.5rem;
+  width: 30rem;
+  height: 4rem;
+  border-radius: 40px;
+  border: none;
+  font-size: 1.3rem;
+}
+
+/* Search button */
+.btn-search {
+  margin-top: 13rem;
+  padding: 1rem;
+  border-radius: 40px;
+  border: none;
+  background-color: oklch(80.8% 0.114 19.571);
+  color: black;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: 1s background-color ease;
+}
+
+.btn-search:hover {
+  background-color: oklch(57.7% 0.245 27.325);
+  cursor: pointer;
+}
+
+/* Hero Section*/
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 4rem;
+  gap: 1.5rem;
+}
+.cityCard{
+  font-size: 3rem;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+.tempCard{
+  font-size: 4rem;
+  text-transform: uppercase;
+}
+.conditionCard{
+  font-size: 1.4rem;
+}
+.feelsCard{
+  font-size: 1.5rem;
+}
+.humidityCard{
+  font-size: 1.6rem;
+}
+.windCard{
+  font-size: 1.7rem;
+}
+@media(width > 1600px){
+  .container{
+    margin: 0 auto;
+  }
+}
+@media(width < 670px){
+  .usr-inputBox{
+    width: 25rem;
+  }
+}
+@media(width < 550px){
+  .usr-inputBox{
+    width: 21rem;
+  }
+}
+@media(width< 450px){
+  .weatherForm{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .usr-inputBox{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4rem;
+  }
+  .btn-search{
+    margin-top: 1rem;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
